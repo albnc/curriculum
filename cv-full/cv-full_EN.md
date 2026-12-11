@@ -392,40 +392,42 @@ DOI: [10.11606/D.18.2018.tde-10122018-225948](https://doi.org/10.11606/D.18.2018
 14. [Elaine Rodrigues Ribeiro](https://lattes.cnpq.br/4988917064689096). **Exploratory method analysis using Wavelet to detect patterns and anomalies in traffic history data**. 2017. MSc dissertation (Transportation Engineering) - University of São Paulo. Scholarship: CAPES\
 DOI: [10.11606/D.18.2017.tde-07112017-212156](https://doi.org/10.11606/D.18.2017.tde-07112017-212156)
 
-#### Undergraduate research (16)
+#### Undergraduate research (17)
 
 
-1. Patrick Gabriel Quintino. **Impact of Truck Fleet Composition on Runaway Truck Ramp Design**. 2025. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: CNPq PIBIC. 
+1. [Fabricio de Matos](https://lattes.cnpq.br/1401504528774648). **Bus access to public facilities in Brazilian cities**. 2026. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: CNPq PIBIC.
 
-2. Gabriel Brunhara Alizon. **Vulnerabilidade de vias urbanas a eventos climáticos extremos a partir de características topográficas e morfológica**. 2025. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+2. Patrick Gabriel Quintino. **Impact of Truck Fleet Composition on Runaway Truck Ramp Design**. 2025. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: CNPq PIBIC. 
 
-3. Guilherme Lima Bigatao. **Analysis of Travel Patterns of Electric and Conventional Bicycles in a Bike-Sharing System in the City of São Paulo**. 2024. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+3. Gabriel Brunhara Alizon. **Vulnerabilidade de vias urbanas a eventos climáticos extremos a partir de características topográficas e morfológica**. 2025. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-4. Luan Andre Contel. **Creation of a Satellite Image Database for Vehicle Detection**. 2024. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+4. Guilherme Lima Bigatao. **Analysis of Travel Patterns of Electric and Conventional Bicycles in a Bike-Sharing System in the City of São Paulo**. 2024. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-5. Miguel José Sertori. **Creation of a Truck Image Database for Automatic Classification**. 2023. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+5. Luan Andre Contel. **Creation of a Satellite Image Database for Vehicle Detection**. 2024. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-6. Andre de Carvalho Fiedler. **Cataloging Urban Sprawl Processes in Brazilian Cities Using Graph Theory**. 2022. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+6. Miguel José Sertori. **Creation of a Truck Image Database for Automatic Classification**. 2023. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-7. Felipe Urso Parreira Pinto. **Effect of Lockdown on the COVID-19 Pandemic: A Comparative Study Between Australia and Brazil**. 2022. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+7. Andre de Carvalho Fiedler. **Cataloging Urban Sprawl Processes in Brazilian Cities Using Graph Theory**. 2022. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-8. Pedro Henrique de Lima Bertoli. **Impact of the Pandemic on the Travel Patterns of Highway Users in São Paulo**. 2022. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+8. Felipe Urso Parreira Pinto. **Effect of Lockdown on the COVID-19 Pandemic: A Comparative Study Between Australia and Brazil**. 2022. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-9. Lucas Locatelli Helena. **Image-Based Method for Axle Detection and Truck Classification**. 2021. Undergraduate research (Electrical Engineering) - University of São Paulo. Scholarship: CNPq (supervisor's grant). 
+9. Pedro Henrique de Lima Bertoli. **Impact of the Pandemic on the Travel Patterns of Highway Users in São Paulo**. 2022. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-10. Danilo Bovo Carneiro. **Implementation of a Road Traffic Simulation Model Using Cellular Automata**. 2020. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme).
+10. Lucas Locatelli Helena. **Image-Based Method for Axle Detection and Truck Classification**. 2021. Undergraduate research (Electrical Engineering) - University of São Paulo. Scholarship: CNPq (supervisor's grant). 
 
-11. Eraldo Dias de Castro Neto. **Accessibility Analysis of Bikeways Based on Cyclist Total Effort**. 2019. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: CNPq PIBIC. 
+11. Danilo Bovo Carneiro. **Implementation of a Road Traffic Simulation Model Using Cellular Automata**. 2020. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme).
 
-12. Leticia Lourenço. **Analysis of Legislative Changes in Vehicle Weight Regulations and Their Impact on Pavement Service Life**. 2018. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+12. Eraldo Dias de Castro Neto. **Accessibility Analysis of Bikeways Based on Cyclist Total Effort**. 2019. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: CNPq PIBIC. 
 
-13. Luciane Sobral. **Análise do impacto da liberação do caminhão canavieiro de 91 toneladas na infraestrutura viária**. 2018. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+13. Leticia Lourenço. **Analysis of Legislative Changes in Vehicle Weight Regulations and Their Impact on Pavement Service Life**. 2018. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-14. Paulo Cesar Rodrigues Filho. **Calibration of Driver Behavior Parameters on São Paulo Highways for the VISSIM Simulation Model**. 2018. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
+14. Luciane Sobral. **Análise do impacto da liberação do caminhão canavieiro de 91 toneladas na infraestrutura viária**. 2018. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-15. Luiza Fonseca Orlando. **Characterization of Driver Behavior Based on Data Shared in Traffic Mapping Services**. 2018. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: none. 
+15. Paulo Cesar Rodrigues Filho. **Calibration of Driver Behavior Parameters on São Paulo Highways for the VISSIM Simulation Model**. 2018. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: USP-EESC PUB (USP unified scholarship programme). 
 
-16. Fernando Silva Lima. **Calibration of Fundamental Parameters of Flow-Speed Curves on Divided Highways in the State of São Paulo**. 2017. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: CNPq PIBIC. 
+16. Luiza Fonseca Orlando. **Characterization of Driver Behavior Based on Data Shared in Traffic Mapping Services**. 2018. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: none. 
+
+17. Fernando Silva Lima. **Calibration of Fundamental Parameters of Flow-Speed Curves on Divided Highways in the State of São Paulo**. 2017. Undergraduate research (Civil Engineering) - University of São Paulo. Scholarship: CNPq PIBIC. 
 
 #### Final-year projects (29)
 
@@ -507,12 +509,11 @@ DOI: [10.11606/D.18.2017.tde-07112017-212156](https://doi.org/10.11606/D.18.2017
 
 2. [Murilo Colin da Silveira](https://lattes.cnpq.br/2158424254735233). **Implementing truck brake-efficiency loss in the SUMO traffic model**. Scholarship: CNPq
 
-#### Undergraduate research — ongoing (2)
+#### Undergraduate research — ongoing (1)
 
 
-1. [Fabricio de Matos](https://lattes.cnpq.br/1401504528774648). **Bus access to public facilities in Brazilian cities**. Scholarship: PIBIC
 
-2. [Isabelly Cristine Cândido Batista](http://lattes.cnpq.br/4242646632967599). **Bus accessibility in Santa Rita do Sapucaí-MG**. Scholarship: none
+1. [Isabelly Cristine Cândido Batista](http://lattes.cnpq.br/4242646632967599). **Bus accessibility in Santa Rita do Sapucaí-MG**. Scholarship: none
 
 # Research output
 

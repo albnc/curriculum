@@ -99,7 +99,7 @@ Concluídas
 : {{dout_concl}} doutorados · {{mest_concl}} mestrados · {{ic_concl}} iniciações científicas · {{tcc_concl}} TCCs
 
 Em andamento
-: {{dout_and}} doutorados · {{mest_and}} mestrados · {{ic_and}} iniciações científicas
+: doutorado: {{dout_and}} · mestrado: {{mest_and}} · iniciação científica: {{ic_and}}
 
 Bancas
 : {{bancas_dout}} de doutorado · {{bancas_mest}} de mestrado · {{concursos}} concursos docentes

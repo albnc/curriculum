@@ -386,39 +386,41 @@ DOI: [10.11606/D.18.2018.tde-10122018-225948](https://doi.org/10.11606/D.18.2018
 14. [Elaine Rodrigues Ribeiro](https://lattes.cnpq.br/4988917064689096). **Análise exploratória de método utilizando Wavelet para detecção de padrões e anomalias em dados históricos do tráfego veicular**. 2017. Dissertação (Engenharia de Transportes) - Universidade de São Paulo. Bolsa: CAPES\
 DOI: [10.11606/D.18.2017.tde-07112017-212156](https://doi.org/10.11606/D.18.2017.tde-07112017-212156)
 
-#### Iniciação Científica (16)
+#### Iniciação Científica (17)
 
-1. Patrick Gabriel Quintino. **Impacto da composição da frota de caminhões em projetos de rampas de escape de emergência**. 2025. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: CNPq PIBIC (Programa Institucional de Bolsas de Iniciação Científica). 
+1. [Fabricio de Matos](https://lattes.cnpq.br/1401504528774648). **Análise do acesso a equipamentos públicos por ônibus em cidades brasileiras**. 2026. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: CNPq PIBIC (Programa Institucional de Bolsas de Iniciação Científica).
 
-2. Gabriel Brunhara Alizon. **Vulnerabilidade de vias urbanas a eventos climáticos extremos a partir de características topográficas e morfológica**. 2025. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+2. Patrick Gabriel Quintino. **Impacto da composição da frota de caminhões em projetos de rampas de escape de emergência**. 2025. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: CNPq PIBIC (Programa Institucional de Bolsas de Iniciação Científica). 
 
-3. Guilherme Lima Bigatao. **Análise do padrão de viagens feitas por bicicletas elétricas e convencionais em um sistema de compartilhamento de bicicletas na cidade de São Paulo**. 2024. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+3. Gabriel Brunhara Alizon. **Vulnerabilidade de vias urbanas a eventos climáticos extremos a partir de características topográficas e morfológica**. 2025. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-4. Luan Andre Contel. **Criação de banco de dados de imagens de satélite para detecção de veículos**. 2024. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+4. Guilherme Lima Bigatao. **Análise do padrão de viagens feitas por bicicletas elétricas e convencionais em um sistema de compartilhamento de bicicletas na cidade de São Paulo**. 2024. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-5. Miguel José Sertori. **Criação de banco de dados de imagens de caminhões para classificação automática**. 2023. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+5. Luan Andre Contel. **Criação de banco de dados de imagens de satélite para detecção de veículos**. 2024. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-6. Andre de Carvalho Fiedler. **Catalogação dos processos de espraiamento urbano em cidades brasileiras a partir da teoria dos grafos**. 2022. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+6. Miguel José Sertori. **Criação de banco de dados de imagens de caminhões para classificação automática**. 2023. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-7. Felipe Urso Parreira Pinto. **Efeito do lockdown sobre a pandemia de COVID-19: estudo comparativo entre Austrália e Brasil**. 2022. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+7. Andre de Carvalho Fiedler. **Catalogação dos processos de espraiamento urbano em cidades brasileiras a partir da teoria dos grafos**. 2022. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-8. Pedro Henrique de Lima Bertoli. **Impacto da pandemia no perfil de viagens dos usuários de rodovias em São Paulo**. 2022. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+8. Felipe Urso Parreira Pinto. **Efeito do lockdown sobre a pandemia de COVID-19: estudo comparativo entre Austrália e Brasil**. 2022. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-9. Lucas Locatelli Helena. **Método baseado em imagem para detecção de eixos e classificação de caminhões**. 2021. Iniciação científica (Engenharia Elétrica) - Universidade de São Paulo. Bolsa: CNPq projeto do docente. 
+9. Pedro Henrique de Lima Bertoli. **Impacto da pandemia no perfil de viagens dos usuários de rodovias em São Paulo**. 2022. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-10. Danilo Bovo Carneiro. **Implementação de um modelo de simulação de tráfego rodoviário usando Cellular Automata**. 2020. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas).
+10. Lucas Locatelli Helena. **Método baseado em imagem para detecção de eixos e classificação de caminhões**. 2021. Iniciação científica (Engenharia Elétrica) - Universidade de São Paulo. Bolsa: CNPq projeto do docente. 
 
-11. Eraldo Dias de Castro Neto. **Análise de acessibilidade em ciclovias a partir do esforço total do ciclista**. 2019. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: CNPq PIBIC (Programa Institucional de Bolsas de Iniciação Científica). 
+11. Danilo Bovo Carneiro. **Implementação de um modelo de simulação de tráfego rodoviário usando Cellular Automata**. 2020. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas).
 
-12. Leticia Lourenço. **Análise das alterações na legislação de pesos de veículos no impacto da  vida útil do pavimento**. 2018. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+12. Eraldo Dias de Castro Neto. **Análise de acessibilidade em ciclovias a partir do esforço total do ciclista**. 2019. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: CNPq PIBIC (Programa Institucional de Bolsas de Iniciação Científica). 
 
-13. Luciane Sobral. **Análise do impacto da liberação do caminhão canavieiro de 91 toneladas na infraestrutura viária**. 2018. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+13. Leticia Lourenço. **Análise das alterações na legislação de pesos de veículos no impacto da  vida útil do pavimento**. 2018. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-14. Paulo Cesar Rodrigues Filho. **Calibração dos parâmetros do comportamento dos motoristas em rodovias paulistas para o modelo de simulação VISSIM**. 2018. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
+14. Luciane Sobral. **Análise do impacto da liberação do caminhão canavieiro de 91 toneladas na infraestrutura viária**. 2018. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-15. Luiza Fonseca Orlando. **Caracterização do comportamento dos motoristas a partir de dados compartilhados em serviços de mapeamento de tráfego**. 2018. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: sem bolsa. 
+15. Paulo Cesar Rodrigues Filho. **Calibração dos parâmetros do comportamento dos motoristas em rodovias paulistas para o modelo de simulação VISSIM**. 2018. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: USP-EESC PUB (Programa Unificado de Bolsas). 
 
-16. Fernando Silva Lima. **Calibração dos parâmetros fundamentais das curvas fluxo-velocidade em rodovias divididas do estado de São Paulo**. 2017. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: CNPq PIBIC (Programa Institucional de Bolsas de Iniciação Científica). 
+16. Luiza Fonseca Orlando. **Caracterização do comportamento dos motoristas a partir de dados compartilhados em serviços de mapeamento de tráfego**. 2018. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: sem bolsa. 
+
+17. Fernando Silva Lima. **Calibração dos parâmetros fundamentais das curvas fluxo-velocidade em rodovias divididas do estado de São Paulo**. 2017. Iniciação científica (Engenharia Civil) - Universidade de São Paulo. Bolsa: CNPq PIBIC (Programa Institucional de Bolsas de Iniciação Científica). 
 
 #### Trabalho de Conclusão de Curso (29)
 
@@ -496,11 +498,10 @@ DOI: [10.11606/D.18.2017.tde-07112017-212156](https://doi.org/10.11606/D.18.2017
 
 2. [Murilo Colin da Silveira](https://lattes.cnpq.br/2158424254735233). **Implementação da perda de eficiência de freios de caminhões no modelo SUMO**. Bolsa: CNPq
 
-#### Iniciação Científica em andamento (2)
+#### Iniciação Científica em andamento (1)
 
-1. [Fabricio de Matos](https://lattes.cnpq.br/1401504528774648). **Análise do acesso à equipamentos públicos por ônibus em cidades brasileiras**. Bolsa: PIBIC
 
-2. [Isabelly Cristine Cândido Batista](http://lattes.cnpq.br/4242646632967599). **Análise de acessibilidade por ônibus em Santa Rita do Sapucaí-MG**. Bolsa: sem bolsa
+1. [Isabelly Cristine Cândido Batista](http://lattes.cnpq.br/4242646632967599). **Análise de acessibilidade por ônibus em Santa Rita do Sapucaí-MG**. Bolsa: sem bolsa
 
 # Produção Científica
 

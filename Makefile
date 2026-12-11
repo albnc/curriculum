@@ -11,7 +11,7 @@ SHORT  := $(foreach l,$(LANGS),pdf/ALCunha_CV-Short_$(l).pdf)
 SUMULA := $(foreach l,$(LANGS),pdf/ALCunha_Sumula-FAPESP_$(l).pdf)
 FULL   := $(foreach l,$(LANGS),pdf/ALCunha_CV-Full_$(l).pdf)
 
-.PHONY: all short sumula full clean lattes numbers
+.PHONY: all short sumula full clean lattes numbers profile
 all: short sumula full
 short:  $(SHORT)
 sumula: $(SUMULA)
@@ -36,6 +36,11 @@ numbers:
 
 data/numbers.yaml: cv-full/cv-full_PT.md data/manual.yaml _build/numbers.py
 	python3 _build/numbers.py
+
+# README do perfil do GitHub (repositório albnc/albnc, clonado ao lado deste)
+PROFILE ?= ../albnc/README.md
+profile: data/numbers.yaml
+	python3 _build/profile_readme.py $(PROFILE)
 
 clean:
 	rm -f pdf/*.pdf

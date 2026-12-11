@@ -14,8 +14,22 @@ def norm(s):
     s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]', '', s)
 
-# títulos em inglês das orientações (Lattes)
+# títulos em inglês das orientações (Lattes) + traduções para orientações em andamento
 EN_TITLE = {}
+EXTRA_EN = {
+    'Análise do comportamento de motociclistas em segmentos urbanos: relação entre padrões de pilotagem e perfil do condutor':
+        'Analysis of motorcyclist behaviour on urban segments: relationship between riding patterns and rider profile',
+    'Avaliação de inferência causal e efeitos espaciais no comportamento de viagem':
+        'Evaluation of causal inference and spatial effects on travel behaviour',
+    'Comparação de métodos de previsão de alagamentos para avaliação de resiliência urbana: Estudo aplicado ao transporte público de Curitiba, PR':
+        'Comparing flood prediction methods to assess urban resilience: an application to public transport in Curitiba, PR',
+    'Implementação da perda de eficiência de freios de caminhões no modelo SUMO':
+        'Implementing truck brake-efficiency loss in the SUMO traffic model',
+    'Análise do acesso à equipamentos públicos por ônibus em cidades brasileiras':
+        'Bus access to public facilities in Brazilian cities',
+    'Análise de acessibilidade por ônibus em Santa Rita do Sapucaí-MG':
+        'Bus accessibility in Santa Rita do Sapucaí-MG',
+}
 xmls = glob.glob('lattes/*.xml')
 if xmls:
     r = ET.parse(xmls[0]).getroot()
@@ -23,6 +37,8 @@ if xmls:
         t, ti = e.get('TITULO') or e.get('TITULO-DO-TRABALHO'), e.get('TITULO-INGLES') or e.get('TITULO-DO-TRABALHO-INGLES')
         if t and ti and ti.strip():
             EN_TITLE[norm(t)[:60]] = ti.strip().rstrip('.')
+for t, ti in EXTRA_EN.items():
+    EN_TITLE[norm(t)[:60]] = ti
 
 HEAD = {
  'Identificação e Formação': 'Identification and Education', 'Dados Pessoais': 'Personal details', 'Formação': 'Education',

@@ -345,10 +345,10 @@ DOI: [10.11606/T.18.2025.tde-11022026-082130](https://doi.org/10.11606/T.18.2025
 
 #### Mestrado concluído (14)
 
-1. [Andressa Vitório Costa](http://lattes.cnpq.br/7862988333397510). **Acessibilidade aos CREAS: Análise da distância física e social dos cidadãos da região metropolitana de Belo Horizonte**. 2026. Dissertação (Engenharia de Transportes) - Universidade de São Paulo. Bolsa: sem bolsa
-
-2. [Maria Eduarda Saquetto Michelini](http://lattes.cnpq.br/6355612958124418). **Quem fica para trás na Cidade de 15 Minutos? Pobreza de acessibilidade por caminhada, bicicleta, bicicleta elétrica e transporte público em Curitiba, Brasil**. 2026. Dissertação (Engenharia de Transportes) - Universidade de São Paulo. Bolsa: sem bolsa\
+1. [Andressa Vitório Costa](http://lattes.cnpq.br/7862988333397510). **Acessibilidade aos CREAS: Análise da distância física e social dos cidadãos da região metropolitana de Belo Horizonte**. 2026. Dissertação (Engenharia de Transportes) - Universidade de São Paulo. Bolsa: sem bolsa\
 DOI: [10.11606/D.18.2026.tde-14102026-103054](https://doi.org/10.11606/D.18.2026.tde-14102026-103054)
+
+2. [Maria Eduarda Saquetto Michelini](http://lattes.cnpq.br/6355612958124418). **Quem fica para trás na Cidade de 15 Minutos? Pobreza de acessibilidade por caminhada, bicicleta, bicicleta elétrica e transporte público em Curitiba, Brasil**. 2026. Dissertação (Engenharia de Transportes) - Universidade de São Paulo. Bolsa: sem bolsa
 
 3. Crhistian Emilio Ribeiro. **Avaliação de redes neurais profundas para detecção veicular em imagens de satélite**. 2024. Dissertação (Engenharia de Transportes) - Universidade de São Paulo. Bolsa: sem bolsa\
 DOI: [10.11606/D.18.2024.tde-31102024-114415](https://doi.org/10.11606/D.18.2024.tde-31102024-114415)

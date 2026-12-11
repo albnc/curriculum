@@ -351,10 +351,10 @@ DOI: [10.11606/T.18.2025.tde-11022026-082130](https://doi.org/10.11606/T.18.2025
 #### MSc — completed (14)
 
 
-1. [Andressa Vitório Costa](http://lattes.cnpq.br/7862988333397510). **Accessibility to CREAS: An analysis of the physical and social distance of citizens in the Belo Horizonte Metropolitan Region**. 2026. MSc dissertation (Transportation Engineering) - University of São Paulo. Scholarship: none
-
-2. [Maria Eduarda Saquetto Michelini](http://lattes.cnpq.br/6355612958124418). **Who Is Left Behind in the 15-Minute City? Accessibility Poverty by Walking, Cycling, E-Bike, and Public Transport in Curitiba, Brazil**. 2026. MSc dissertation (Transportation Engineering) - University of São Paulo. Scholarship: none\
+1. [Andressa Vitório Costa](http://lattes.cnpq.br/7862988333397510). **Accessibility to CREAS: An analysis of the physical and social distance of citizens in the Belo Horizonte Metropolitan Region**. 2026. MSc dissertation (Transportation Engineering) - University of São Paulo. Scholarship: none\
 DOI: [10.11606/D.18.2026.tde-14102026-103054](https://doi.org/10.11606/D.18.2026.tde-14102026-103054)
+
+2. [Maria Eduarda Saquetto Michelini](http://lattes.cnpq.br/6355612958124418). **Who Is Left Behind in the 15-Minute City? Accessibility Poverty by Walking, Cycling, E-Bike, and Public Transport in Curitiba, Brazil**. 2026. MSc dissertation (Transportation Engineering) - University of São Paulo. Scholarship: none
 
 3. Crhistian Emilio Ribeiro. **Evaluation of deep neural networks for vehicle detection in satellite images**. 2024. MSc dissertation (Transportation Engineering) - University of São Paulo. Scholarship: none\
 DOI: [10.11606/D.18.2024.tde-31102024-114415](https://doi.org/10.11606/D.18.2024.tde-31102024-114415)
@@ -494,25 +494,25 @@ DOI: [10.11606/D.18.2017.tde-07112017-212156](https://doi.org/10.11606/D.18.2017
 #### PhD — ongoing (2)
 
 
-1. [Elaine Rodrigues Ribeiro](https://lattes.cnpq.br/4988917064689096). **Análise do comportamento de motociclistas em segmentos urbanos: relação entre padrões de pilotagem e perfil do condutor**. Scholarship: CAPES
+1. [Elaine Rodrigues Ribeiro](https://lattes.cnpq.br/4988917064689096). **Analysis of motorcyclist behaviour on urban segments: relationship between riding patterns and rider profile**. Scholarship: CAPES
 
-2. [Pedro Henrique Caldeira Caliari](http://lattes.cnpq.br/7503266177637246). **Avaliação de inferência causal e efeitos espaciais no comportamento de viagem**. Scholarship: CNPq
+2. [Pedro Henrique Caldeira Caliari](http://lattes.cnpq.br/7503266177637246). **Evaluation of causal inference and spatial effects on travel behaviour**. Scholarship: CNPq
 
 #### MSc — ongoing (2)
 
 
 
 
-1. [Rodrigo Otávio Fraga Peixoto de Oliveira](http://lattes.cnpq.br/3660336154224847). **Comparação de métodos de previsão de alagamentos para avaliação de resiliência urbana: Estudo aplicado ao transporte público de Curitiba, PR**. Scholarship: none
+1. [Rodrigo Otávio Fraga Peixoto de Oliveira](http://lattes.cnpq.br/3660336154224847). **Comparing flood prediction methods to assess urban resilience: an application to public transport in Curitiba, PR**. Scholarship: none
 
-2. [Murilo Colin da Silveira](https://lattes.cnpq.br/2158424254735233). **Implementação da perda de eficiência de freios de caminhões no modelo SUMO**. Scholarship: CNPq
+2. [Murilo Colin da Silveira](https://lattes.cnpq.br/2158424254735233). **Implementing truck brake-efficiency loss in the SUMO traffic model**. Scholarship: CNPq
 
 #### Undergraduate research — ongoing (2)
 
 
-1. [Fabricio de Matos](https://lattes.cnpq.br/1401504528774648). **Análise do acesso à equipamentos públicos por ônibus em cidades brasileiras**. Scholarship: PIBIC
+1. [Fabricio de Matos](https://lattes.cnpq.br/1401504528774648). **Bus access to public facilities in Brazilian cities**. Scholarship: PIBIC
 
-2. [Isabelly Cristine Cândido Batista](http://lattes.cnpq.br/4242646632967599). **Análise de acessibilidade por ônibus em Santa Rita do Sapucaí-MG**. Scholarship: none
+2. [Isabelly Cristine Cândido Batista](http://lattes.cnpq.br/4242646632967599). **Bus accessibility in Santa Rita do Sapucaí-MG**. Scholarship: none
 
 # Research output
 

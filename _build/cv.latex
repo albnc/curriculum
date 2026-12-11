@@ -1,0 +1,53 @@
+% Template pandoc minimalista para os currículos (pandoc >= 2.9, XeLaTeX)
+\documentclass[$if(fontsize)$$fontsize$$else$10pt$endif$,a4paper]{article}
+
+% --- Fonte -------------------------------------------------------------
+\usepackage{fontspec}
+\setmainfont{Lato}[Ligatures=TeX]
+\newfontfamily\lightfont{Lato Light}[BoldFont={Lato Bold}]
+\newfontfamily\blackfont{Lato Black}
+
+% --- Página ------------------------------------------------------------
+\usepackage[$if(geometry)$$for(geometry)$$geometry$$sep$,$endfor$$else$left=20mm,right=20mm,top=18mm,bottom=20mm$endif$]{geometry}
+\usepackage{xcolor}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr,lastpage}
+\usepackage{ragged2e}
+\usepackage{microtype}
+\usepackage{tikz}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={$title$$if(doctype)$ -- $doctype$$endif$}, pdfauthor={$title$}}
+
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{-\maxdimen}
+\urlstyle{same}
+
+% --- Metadados disponíveis para o estilo ----------------------------------
+\def\cvname{$title$}
+\def\cvrole{$if(subtitle)$$subtitle$$endif$}
+\def\cvaffil{$if(affiliation)$$affiliation$$endif$}
+\def\cvcontact{$if(contact)$$contact$$endif$}
+\def\cvdoctype{$if(doctype)$$doctype$$endif$}
+\def\cvupdated{$if(date)$$date$$endif$}
+\def\cvfoot{$if(footer)$$footer$$else$$title$$endif$}
+\def\cvpage{$if(page-label)$$page-label$$else$p.$endif$}
+\def\cvof{$if(of-label)$$of-label$$else$/$endif$}
+
+% --- Estilo (cores, títulos, cabeçalho) -------------------------------------
+$for(header-includes)$
+$header-includes$
+$endfor$
+
+\begin{document}
+\RaggedRight
+\makecvheader
+
+$body$
+
+\end{document}

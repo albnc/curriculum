@@ -1,0 +1,6 @@
+_preview/
+*.log
+*.aux
+lattes/*
+!lattes/README.md
+__pycache__/

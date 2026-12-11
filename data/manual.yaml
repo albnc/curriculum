@@ -1,0 +1,25 @@
+# Números que NÃO saem do CV completo. Edite aqui.
+# Os demais (artigos, orientações, bancas...) são contados por _build/numbers.py
+# a partir de cv-full/cv-full_PT.md e gravados em data/numbers.yaml.
+
+# Captação de recursos (valores do CV completo; EUR 6,3 e AUD 3,5 como em old_version/CV/funds.R)
+#   Coordenador: RUMO/ANTT 11.000.000 + CNPq 72.000 + 40.000 + 15.000
+#                + CAPES-Print AUD 150.000 (525.000) + consultorias 409.631  = 12.061.631
+#   Participação: CCD 2.500.000 + IARA 10.000.000 + CAPES/FCT 20.000
+#                + Zagreb EUR 8.000 + EUR 8.500 (103.950)                    = 12.623.950
+captacao_total: "R$ 24,7 milhões"
+captacao_coord: "R$ 12,1 milhões"
+captacao_total_en: "BRL 24.7 million"
+captacao_coord_en: "BRL 12.1 million"
+captacao_total_usd: "USD 4.5 million"
+
+# Citações (atualizar periodicamente)
+citacoes_wos: 204
+citacoes_scholar: 562
+
+# Itens da súmula FAPESP sem equivalente no CV completo
+livros: 0
+capitulos: 1
+posdoc_concl: 0
+posdoc_and: 0
+consultorias: 3

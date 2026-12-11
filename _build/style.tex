@@ -1,0 +1,31 @@
+% ESTILO — "Faixa": faixa escura no topo da 1a página, títulos com marcador lateral
+\definecolor{band}{HTML}{243B53}
+\definecolor{accent}{HTML}{2F6690}
+\definecolor{cvmark}{HTML}{C8963E}
+\input{common.tex}
+\newsavebox{\cvheadbox}\newlength{\cvband}
+\newcommand{\makecvheader}{%
+  \sbox{\cvheadbox}{\begin{minipage}[t]{\linewidth}
+    \hypersetup{urlcolor=white}\color{white}\RaggedRight
+    \ifx\cvdoctype\empty\else{\hfill\footnotesize\addfontfeature{LetterSpace=12}\MakeUppercase{\cvdoctype}\par}\vspace{2pt}\fi
+    {\fontsize{24}{28}\selectfont\lightfont\cvname\par}\vspace{4pt}
+    \ifx\cvrole\empty\else{\large\cvrole\par}\vspace{2pt}\fi
+    \ifx\cvaffil\empty\else{\small\color{white!78!band}\cvaffil\par}\fi
+    \ifx\cvcontact\empty\else\vspace{5pt}{\small\cvcontact\par}\fi
+  \end{minipage}}%
+  \setlength{\cvband}{\dimexpr\ht\cvheadbox+\dp\cvheadbox+\topmargin+1in+\headheight+\headsep+7mm\relax}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[band] (current page.north west) rectangle ([yshift=-\cvband]current page.north east);
+    \fill[cvmark] ([yshift=-\cvband]current page.north west) rectangle ([yshift=-\cvband-1.2mm]current page.north east);
+  \end{tikzpicture}%
+  \usebox{\cvheadbox}\par\vspace{9mm}}
+
+\titleformat{\section}{\large\bfseries\color{band}}{}{0pt}{{\color{cvmark}\rule[-0.25ex]{3pt}{2.5ex}}\hspace{7pt}}
+\titlespacing*{\section}{0pt}{14pt}{5pt}
+\titleformat{\subsection}{\normalsize\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+\titleformat{\subsubsection}{\small\bfseries\color{muted}}{}{0pt}{}
+\titlespacing*{\subsubsection}{0pt}{6pt}{2pt}
+
+\setlist[description]{style=multiline, leftmargin=26mm, labelsep=3mm, itemsep=4pt, topsep=3pt,
+  font={\normalfont\small\bfseries\color{accent}}}
